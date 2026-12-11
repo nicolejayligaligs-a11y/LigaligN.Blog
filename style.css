@@ -1,20 +1,21 @@
-* {
+/* ==========================================================
+   1. RESET AND BOX-SIZING
+   ========================================================== */
+*,
+*::before,
+*::after {
   box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
+/* ==========================================================
+   2. BASE STYLES (page, typography, images)
+   ========================================================== */
 body {
   font-family: 'Inter', sans-serif;
   background-color: #FDFCF9;
   color: #69716A;
-  margin: 0;
-}
-
-header,
-main,
-footer {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0 24px;
 }
 
 h1 {
@@ -32,6 +33,7 @@ h3 {
   line-height: 1.35;
   letter-spacing: -0.3px;
   color: #25372F;
+  margin-bottom: 8px;
 }
 
 p {
@@ -46,6 +48,99 @@ a {
 }
 
 img {
+  display: block;
   max-width: 100%;
   height: auto;
+}
+
+/* ==========================================================
+   3. PAGE LAYOUT (centered container, Flexbox)
+   ========================================================== */
+header,
+main,
+footer {
+  width: 100%;
+  max-width: 1248px;
+  margin: 0 auto;
+  padding-inline: 24px;
+}
+
+header {
+  padding-block: 32px;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+}
+
+main > section {
+  max-width: 824px;
+  padding-block: 24px;
+  border-bottom: 1px solid #DFE3DA;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding-block: 32px;
+}
+
+/* ==========================================================
+   4. POST CARDS (Grid: photo left, text right)
+   ========================================================== */
+.post {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  grid-template-rows: auto 1fr;
+  grid-template-areas:
+    "image title"
+    "image text";
+  column-gap: 24px;
+}
+
+.post h2 {
+  grid-area: title;
+}
+
+.post p {
+  grid-area: text;
+}
+
+.post figure {
+  grid-area: image;
+  align-self: start;
+}
+
+.post figure img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.post figcaption {
+  margin-top: 8px;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* ==========================================================
+   5. MOBILE (390px frame)
+   ========================================================== */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 28px;
+  }
+
+  .post {
+    grid-template-columns: 132px 1fr;
+    column-gap: 16px;
+  }
+
+  footer {
+    flex-direction: column;
+    gap: 8px;
+  }
 }
