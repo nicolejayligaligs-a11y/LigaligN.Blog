@@ -5,20 +5,26 @@
 body {
   font-family: Arial, sans-serif;
   background-color: #FDFCF9;
+  color: #69716A;
   margin: 0;
   padding: 20px;
-
 }
 
 header {
   text-align: center;
 }
 
-h1 {
+h1,
+h2,
+h3 {
   color: #25372F;
 }
 
 p {
   color: #69716A;
   line-height: 1.6;
+}
+
+a {
+  color: #385746;
 }
