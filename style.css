@@ -3,28 +3,49 @@
 }
 
 body {
-  font-family: Arial, sans-serif;
+  font-family: 'Inter', sans-serif;
   background-color: #FDFCF9;
   color: #69716A;
   margin: 0;
-  padding: 20px;
 }
 
-header {
-  text-align: center;
+header,
+main,
+footer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
 }
 
-h1,
+h1 {
+  font-size: 38px;
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -0.3px;
+  color: #25372F;
+}
+
 h2,
 h3 {
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -0.3px;
   color: #25372F;
 }
 
 p {
-  color: #69716A;
+  font-size: 15px;
+  font-weight: 400;
   line-height: 1.6;
+  color: #69716A;
 }
 
 a {
   color: #385746;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
 }
