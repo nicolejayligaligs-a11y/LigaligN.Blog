@@ -4,9 +4,10 @@
 
 body {
   font-family: Arial, sans-serif;
-  background-color: #f4f4f4;
+  background-color: #FDFCF9;
   margin: 0;
   padding: 20px;
+
 }
 
 header {
@@ -14,10 +15,10 @@ header {
 }
 
 h1 {
-  color: #333;
+  color: #25372F;
 }
 
 p {
-  color: #555;
+  color: #69716A;
   line-height: 1.6;
 }
